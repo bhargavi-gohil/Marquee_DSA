@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "countingSort",
+            "request": "launch",
+            "mainClass": "countingSort",
+            "projectName": "DSA_a9e091f2"
+        },
+        {
+            "type": "java",
+            "name": "Buy_Sell_Stocks",
+            "request": "launch",
+            "mainClass": "Buy_Sell_Stocks",
+            "projectName": "DSA_a9e091f2"
+        },
+        {
+            "type": "java",
             "name": "trappedWater",
             "request": "launch",
             "mainClass": "trappedWater",
