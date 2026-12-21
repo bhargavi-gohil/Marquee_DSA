@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "RemoveSmall",
+            "request": "launch",
+            "mainClass": "CodeForces.RemoveSmall",
+            "projectName": "DSA_a9e091f2"
+        },
+        {
+            "type": "java",
             "name": "EvenArray",
             "request": "launch",
             "mainClass": "CodeForces.EvenArray",
