@@ -1,4 +1,4 @@
-package CodeForces;
+package CodeForces.Arrays;
 
 import java.util.*;
 
