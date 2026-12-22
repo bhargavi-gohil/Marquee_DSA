@@ -1,10 +1,10 @@
-class Animal {
+class OverHidingAnimal {
      void sound() {
         System.out.println("Animal makes a sound");
     }
 }
 
-class Dog extends Animal {
+class OverHidingDog extends OverHidingAnimal {
      void sound() {
         System.out.println("Dog barks: Woof! Woof!");
     }
@@ -12,8 +12,8 @@ class Dog extends Animal {
 
 public class overHiding {
     public static void main(String[] args) {
-        Animal a = new Dog();
-        Dog d = new Dog();
+        OverHidingAnimal a = new OverHidingDog();
+        OverHidingDog d = new OverHidingDog();
         a.sound();
         d.sound();
     }

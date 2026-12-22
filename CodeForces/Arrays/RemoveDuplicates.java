@@ -1,17 +1,20 @@
 package CodeForces.Arrays;
 
 public class RemoveDuplicates {
-    static void removeDup(String str,int i,StringBuilder newStr,boolean map[]) {
+    static void removeDup(String str,int i,StringBuilder newStr,boolean[] map) {
         if(i == str.length()) {
             System.out.println(newStr);
             return;
         }
         char currChar = str.charAt(i);
-        if(map[currChar - 'a'] == true) {
+        int index = currChar - 'a';
+        if(index < 0 || index >= map.length) {
+            removeDup(str, i + 1, newStr, map);
+        } else if(map[index]) {
             removeDup(str,i+1,newStr,map);
         } else {
             newStr.append(currChar);
-            map[currChar - 'a'] = true;
+            map[index] = true;
             removeDup(str,i+1,newStr,map);
         }
     }

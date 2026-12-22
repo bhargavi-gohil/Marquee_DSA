@@ -1,24 +1,25 @@
-package CodeForces;
+package CodeForces.Arrays;
 import java.util.*;
 public class minDiff{
     public static void main(String[] args){
-        Scanner sc = new Scanner(System.in);
-        int t = sc.nextInt();
-        while(t-- > 0) {
-            int n = sc.nextInt();
-            int[] arr = new int[n];
-            for(int i=0; i<n; i++) {
-                arr[i] = sc.nextInt();
-            }
-            Arrays.sort(arr);
-            
-            int minDiff = Integer.MAX_VALUE;
-            for(int i=1; i<n; i++) {
-                int diff = arr[i] - arr[i-1];
+        try (Scanner sc = new Scanner(System.in)) {
+            int t = sc.nextInt();
+            while(t-- > 0) {
+                int n = sc.nextInt();
+                int[] arr = new int[n];
+                for(int i=0; i<n; i++) {
+                    arr[i] = sc.nextInt();
+                }
+                Arrays.sort(arr);
+                
+                int minDiff = Integer.MAX_VALUE;
+                for(int i=1; i<n; i++) {
+                    int diff = arr[i] - arr[i-1];
 
-                minDiff = Math.min(minDiff, diff);
+                    minDiff = Math.min(minDiff, diff);
+                }
+                System.out.println(minDiff);
             }
-            System.out.println(minDiff);
         }
     }
 

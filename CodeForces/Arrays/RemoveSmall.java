@@ -1,30 +1,31 @@
 
-package CodeForces;
+package CodeForces.Arrays;
 import java.util.*;
 public class RemoveSmall {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int t = sc.nextInt();
+        try (Scanner sc = new Scanner(System.in)) {
+            int t = sc.nextInt();
 
-        while(t-- > 0) {
-            int n = sc.nextInt();
-            int[] arr = new int[n];
+            while(t-- > 0) {
+                int n = sc.nextInt();
+                int[] arr = new int[n];
 
-            for(int i=0; i<n; i++) {
-                arr[i] = sc.nextInt();
-            }
-            Arrays.sort(arr);
-            boolean possible = true;
-            for(int i=1; i<n; i++) {
-                if(arr[i] - arr[i-1] > 1) {
-                    possible = false;
-                    break;
+                for(int i=0; i<n; i++) {
+                    arr[i] = sc.nextInt();
                 }
-            }
-            if(possible) {
-                    System.out.println("YES");
-                } else{
-                    System.out.println("NO");
+                Arrays.sort(arr);
+                boolean possible = true;
+                for(int i=1; i<n; i++) {
+                    if(arr[i] - arr[i-1] > 1) {
+                        possible = false;
+                        break;
+                    }
+                }
+                if(possible) {
+                        System.out.println("YES");
+                    } else{
+                        System.out.println("NO");
+                    }
                 }
         }
     }

@@ -4,26 +4,26 @@ class calculator {
     long add(long a,long b) { return a+b; }
 }
 
-class Animal {
+class PolymorphismAnimal {
     void sound() {
         System.out.println("Animal makes a sound");
     }
 }
 
-class Dog extends Animal {
+class PolymorphismDog extends PolymorphismAnimal {
     void sound() {
         System.out.println("Dog barks: Woof! Woof!");
     }
 }
 
-class Cat extends Animal {
+class PolymorphismCat extends PolymorphismAnimal {
     void sound() {
         System.out.println("Cat meows: Meow!");
     }
 }
 
-class Animal2 {
-    void showAnimalSound(Animal animal) {
+class PolymorphismDemo {
+    void showAnimalSound(PolymorphismAnimal animal) {
         animal.sound();
     }
 }
@@ -37,9 +37,9 @@ public class polymorphism {
         double ans2 = c.add(3.656, 23.3232);
         System.out.println(ans2);
 
-        Animal2 u = new Animal2();
-        Animal dog = new Dog();
-        Animal cat = new Cat();
+        PolymorphismDemo u = new PolymorphismDemo();
+        PolymorphismAnimal dog = new PolymorphismDog();
+        PolymorphismAnimal cat = new PolymorphismCat();
 
         u.showAnimalSound(dog);
         u.showAnimalSound(cat);
