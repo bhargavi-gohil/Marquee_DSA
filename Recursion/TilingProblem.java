@@ -12,7 +12,7 @@ public class TilingProblem {
         return ways;
     }
     public static void main(String[] args) {
-        int n = 6;
+        int n = 5;
         System.out.println(tiling(n));
     }
 }
