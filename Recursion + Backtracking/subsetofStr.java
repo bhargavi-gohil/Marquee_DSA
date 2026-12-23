@@ -8,8 +8,8 @@ public class subsetofStr {
             }
             return;
         }
-        findSubset(str, i+1, ans); // No 
         findSubset(str, i+1, ans+str.charAt(i)); // yes
+        findSubset(str, i+1, ans); // No 
     }
     public static void main(String[] args) {
         String str = "abc";
