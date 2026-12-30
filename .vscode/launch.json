@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "rhythmicString",
+            "request": "launch",
+            "mainClass": "CodeForces.Recursion.rhythmicString",
+            "projectName": "DSA_a9e091f2"
+        },
+        {
+            "type": "java",
             "name": "subsetofStr",
             "request": "launch",
             "mainClass": "subsetofStr",
